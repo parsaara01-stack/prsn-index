@@ -454,5 +454,119 @@
    }
   ],
   "summary": "A holding broke a rule. Out: Tarsus Pharmaceuticals. Trades on the first calm day (VIX under 30, no spike) in the next week, one close after the signal."
+ },
+ {
+  "date": "2026-12-04",
+  "rules": "3.0",
+  "trigger": "monthly reconstitution",
+  "vix": 21.670000076293945,
+  "regime": "Risk-off",
+  "drift": 0.0113,
+  "adds": [
+   "LSAK"
+  ],
+  "drops": [],
+  "targets": [
+   {
+    "ticker": "INTU",
+    "tier": "core",
+    "target": 0.1353,
+    "from": 0.1394,
+    "conviction": 78.9
+   },
+   {
+    "ticker": "APP",
+    "tier": "core",
+    "target": 0.1329,
+    "from": 0.1248,
+    "conviction": 75.3
+   },
+   {
+    "ticker": "NVO",
+    "tier": "core",
+    "target": 0.1275,
+    "from": 0.1329,
+    "conviction": 66.8
+   },
+   {
+    "ticker": "UBER",
+    "tier": "core",
+    "target": 0.1256,
+    "from": 0.1271,
+    "conviction": 63.9
+   },
+   {
+    "ticker": "PLD",
+    "tier": "core",
+    "target": 0.122,
+    "from": 0.0545,
+    "conviction": 58.2
+   },
+   {
+    "ticker": "MCRI",
+    "tier": "build",
+    "target": 0.0549,
+    "from": 0.0573,
+    "conviction": 66.4
+   },
+   {
+    "ticker": "TDY",
+    "tier": "build",
+    "target": 0.0523,
+    "from": 0.1278,
+    "conviction": 56.3
+   },
+   {
+    "ticker": "MMI",
+    "tier": "build",
+    "target": 0.0522,
+    "from": 0.0503,
+    "conviction": 55.9
+   },
+   {
+    "ticker": "BH",
+    "tier": "build",
+    "target": 0.0514,
+    "from": 0.057,
+    "conviction": 52.9
+   },
+   {
+    "ticker": "RSVR",
+    "tier": "build",
+    "target": 0.0513,
+    "from": 0.0548,
+    "conviction": 52.6
+   },
+   {
+    "ticker": "LSAK",
+    "tier": "toehold",
+    "target": 0.025,
+    "from": 0,
+    "conviction": 65.7
+   },
+   {
+    "ticker": "LTH",
+    "tier": "toehold",
+    "target": 0.0239,
+    "from": 0.0259,
+    "conviction": 50.1
+   },
+   {
+    "ticker": "TTAN",
+    "tier": "toehold",
+    "target": 0.0233,
+    "from": 0.0247,
+    "conviction": 45.4
+   },
+   {
+    "ticker": "GH",
+    "tier": "toehold",
+    "target": 0.0224,
+    "from": 0.0236,
+    "conviction": 37.6
+   }
+  ],
+  "exits": [],
+  "summary": "Monthly reconstitution. In: Lesaka Technologies. Trades on the first calm day (VIX under 30, no spike) in the next week, one close after the signal."
  }
 ]
