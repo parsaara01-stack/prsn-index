@@ -581,5 +581,118 @@
   "targets": [],
   "exits": [],
   "summary": "No trades. Weights are within 0.6 pts of target and nothing failed a rule."
+ },
+ {
+  "date": "2026-12-18",
+  "rules": "3.0",
+  "trigger": "event exit",
+  "vix": 17.389999389648438,
+  "regime": "Mixed",
+  "drift": 0.016,
+  "adds": [],
+  "drops": [
+   "GH"
+  ],
+  "targets": [
+   {
+    "ticker": "INTU",
+    "tier": "core",
+    "target": 0.1375,
+    "from": 0.1304,
+    "conviction": 77.2
+   },
+   {
+    "ticker": "APP",
+    "tier": "core",
+    "target": 0.1345,
+    "from": 0.1489,
+    "conviction": 72.7
+   },
+   {
+    "ticker": "NVO",
+    "tier": "core",
+    "target": 0.1317,
+    "from": 0.117,
+    "conviction": 68.3
+   },
+   {
+    "ticker": "UBER",
+    "tier": "core",
+    "target": 0.1299,
+    "from": 0.1213,
+    "conviction": 65.6
+   },
+   {
+    "ticker": "PLD",
+    "tier": "core",
+    "target": 0.1245,
+    "from": 0.1245,
+    "conviction": 57.4
+   },
+   {
+    "ticker": "MCRI",
+    "tier": "build",
+    "target": 0.0566,
+    "from": 0.054,
+    "conviction": 68.0
+   },
+   {
+    "ticker": "TDY",
+    "tier": "build",
+    "target": 0.0536,
+    "from": 0.053,
+    "conviction": 56.7
+   },
+   {
+    "ticker": "MMI",
+    "tier": "build",
+    "target": 0.0529,
+    "from": 0.0505,
+    "conviction": 54.3
+   },
+   {
+    "ticker": "BH",
+    "tier": "build",
+    "target": 0.0526,
+    "from": 0.0545,
+    "conviction": 53.1
+   },
+   {
+    "ticker": "LTH",
+    "tier": "build",
+    "target": 0.0524,
+    "from": 0.0223,
+    "conviction": 52.3
+   },
+   {
+    "ticker": "LSAK",
+    "tier": "toehold",
+    "target": 0.0256,
+    "from": 0.0261,
+    "conviction": 63.9
+   },
+   {
+    "ticker": "RSVR",
+    "tier": "toehold",
+    "target": 0.0245,
+    "from": 0.0541,
+    "conviction": 50.9
+   },
+   {
+    "ticker": "TTAN",
+    "tier": "toehold",
+    "target": 0.0238,
+    "from": 0.0203,
+    "conviction": 45.2
+   }
+  ],
+  "exits": [
+   {
+    "ticker": "GH",
+    "rule": "Quality cut",
+    "detail": "Quality 25 (unprofitable below scaled-catalyst bar). Catalyst 59, rerate 33."
+   }
+  ],
+  "summary": "A holding broke a rule. Out: Guardant Health. Trades on the first calm day (VIX under 30, no spike) in the next week, one close after the signal."
  }
 ]
