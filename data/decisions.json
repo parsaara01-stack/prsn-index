@@ -694,5 +694,18 @@
    }
   ],
   "summary": "A holding broke a rule. Out: Guardant Health. Trades on the first calm day (VIX under 30, no spike) in the next week, one close after the signal."
+ },
+ {
+  "date": "2026-12-24",
+  "rules": "3.0",
+  "trigger": "no change",
+  "vix": 14.819999694824219,
+  "regime": "Risk-on",
+  "drift": 0.0015,
+  "adds": [],
+  "drops": [],
+  "targets": [],
+  "exits": [],
+  "summary": "No trades. Weights are within 0.1 pts of target and nothing failed a rule."
  }
 ]
